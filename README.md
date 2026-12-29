@@ -1,5 +1,7 @@
 # 🚴‍♂️ Bike Buyers Analysis Dashboard
 
+![Bike Buyers Dashboard](Bike%20Buyers%20Analysis%20Dashboard.PNG)
+
 An interactive dashboard designed using **Microsoft Excel** to analyze the behaviors of bike buyers. 
 **Power Query, Power Pivot, and DAX** tools were used to extract accurate insights and analyses.
 
