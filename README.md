@@ -1,51 +1,50 @@
 # 🚴‍♂️ Bike Buyers Analysis Dashboard
 
-لوحة تحكم تفاعلية تم تصميمها باستخدام **Microsoft Excel** لتحليل سلوكيات مشتري الدراجات.  
-تم استخدام أدوات **Power Query، Power Pivot، و DAX** لاستخلاص رؤى وتحليلات دقيقة.
+An interactive dashboard designed using **Microsoft Excel** to analyze the behaviors of bike buyers. 
+**Power Query, Power Pivot, and DAX** tools were used to extract accurate insights and analyses.
 
 ---
 
-## 📊 ميزات لوحة التحكم
-- نظرة شاملة وسريعة على بيانات المشترين من خلال الرسوم البيانية والمؤشرات الرئيسية.
-- مؤشرات أساسية:
-  - **إجمالي المشتريات:** 495  
-  - **أعلى منطقة مبيعًا:** أمريكا الشمالية  
-  - **متوسط دخل المشترين:** 57,475$  
+## 📊 Dashboard Features
+- A comprehensive, quick overview of buyer data through charts and key indicators.
+- Key indicators:
+ - **Total purchases:** 495 
+ - **Top-selling region:** North America 
+ - **Average buyer income:** $57,475 
 
 ---
 
-## 📈 الرسوم البيانية الرئيسية
-- **مشتري الدراجات حسب الدخل الشهري:** أكبر شريحة في فئة 30K$ - 60K$.  
-- **حسب المستوى التعليمي:** حملة البكالوريوس هم الأكثر شراءً.  
-- **حسب الفئة العمرية:** الفئة "Old" هي الأكثر نشاطًا.  
-- **حسب الجنس:** الذكور أكثر شراءً من الإناث.  
-- **حسب الحالة الاجتماعية:** المتزوجون يمثلون الأغلبية.  
+## 📈 Main Charts
+- **Bike buyers by monthly income:** The largest segment is in the $30K - $60K category. 
+- **By education level:** Bachelor's degree holders are the largest buyer group. 
+- **By age group:** The "Old" group is the most active. 
+- **By gender:** Males purchase more than females. 
+- **By marital status:** Married people make up the majority. 
 
 ---
 
-## 📝 تقرير تحليل البيانات
-### 🔹 ملخص تنفيذي
-من بين **495 عملية شراء**:  
-- الفئة الأهم: ذكور متزوجون، حملة بكالوريوس، دخل بين 30K$ - 60K$.  
-- أكثرهم ضمن الفئات العمرية "Old" و "Middle_Aged".  
-- تركز المبيعات في **أمريكا الشمالية**.  
+## 📝 Data Analysis Report
+### 🔹 Executive Summary
+Among **495 purchases**: 
+- Key segment: married males, bachelor's degree holders, with income between $30K - $60K. 
+- Most of them are in the "Old" and "Middle_Aged" age groups. 
+- Sales are concentrated in **North America**. 
 
-### 🔹 الرؤى التفصيلية
-- **الدخل:** الفئة 30K$ - 60K$ الأعلى (196 مشتريًا).  
-- **المستوى التعليمي:** البكالوريوس يشكلون 169 مشتريًا.  
-- **الجنس:** الذكور 252 مقابل الإناث 243.  
-- **الحالة الاجتماعية:** المتزوجون يمثلون 52%.  
-- **الفئة العمرية:** "Old" و "Middle_Aged" الأكثر نشاطًا.  
-
----
-
-## 🎯 التوصيات
-- **استهداف فئة الدخل المتوسط** (30K$ - 60K$).  
-- **التسويق الموجه** للفئات العمرية "Old" و "Middle_Aged".  
-- **التركيز الجغرافي** على أمريكا الشمالية.  
+### 🔹 Detailed Insights
+- **Income:** The $30K - $60K category is the largest (196 buyers). 
+- **Education level:** Bachelor's degree holders account for 169 buyers. 
+- **Gender:** Males 252 versus females 243. 
+- **Marital status:** Married people represent 52%. 
+- **Age group:** "Old" and "Middle_Aged" are the most active. 
 
 ---
-## 👨‍💻 المؤلف
-تم الإنشاء بواسطة **عبدالله منصور**  
-🔗 للتواصل معي عبر [لينكدإن](https://www.linkedin.com/in/abdullah-mansour-9607172b9/)
 
+## 🎯 Recommendations
+- **Target the middle-income segment** ($30K - $60K). 
+- **Targeted marketing** for the "Old" and "Middle_Aged" age groups. 
+- **Geographic focus** on North America. 
+
+---
+## 👨‍💻 Author
+Created by **Abdullah Mansour** 
+🔗 Connect with me on [LinkedIn](https://linkedin.com/in/abdullah-mansour-9607172b9)
